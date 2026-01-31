@@ -1,0 +1,129 @@
+﻿* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Inter", sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #f2f2f2;
+    }
+
+    /* ---------------- CALCULATOR ---------------- */
+    .calculator {
+      width: 350px;
+      background: #1f222b;
+      padding: 20px;
+    }
+
+    /* ---------------- DISPLAY ---------------- */
+    .display {
+      height: 60px;
+      background: #3a3f77;
+      border-radius: 10px;
+      color: #fff;
+      font-size: 24px;
+      padding: 10px;
+      text-align: right;
+      overflow-x: auto;
+      margin-bottom: 15px;
+    }
+
+    /* ---------------- BUTTON GRID ---------------- */
+    .buttons {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 10px;
+    }
+
+    button {
+      height: 40px;
+      border: none;
+      border-radius: 20px;
+      font-size: 20px;
+      cursor: pointer;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+      width: 50px;
+      padding: 5px 5px;
+
+    }
+
+    button:active {
+      transform: scale(0.95);
+    }
+
+    /* ---------------- BUTTON TYPES ---------------- */
+    .pill-num {
+      background: #484b64;
+      color: #fff;
+    }
+
+    .round-op {
+      background: #f5a623;
+      color: #fff;
+      width: 45px;
+      height: 45px;
+      border-radius: 50%;
+    }
+
+    .pill-clear {
+      background: #C7C9D1;
+      color:#111827;
+    }
+
+    .pill-equal {
+      background-color: lightgray;
+      width: 50px;
+      border-radius: 25px;
+      padding:12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* ---------------- HISTORY ---------------- */
+    .history-header {
+      margin-top: 16px;
+      display: flex;
+      background: #1f2430;
+      border-radius: 10px;
+      padding: 10px;
+      max-height: 100px;
+      overflow-y: auto;
+      color: #d1d5db;
+      font-size: 14px;
+      justify-content: space-between;
+    }
+
+    .bin {
+      cursor: pointer;
+      transition: transform 0.2s ease, color 0.2s ease;
+    }
+
+    .bin:active {
+      transform: scale(0.95);
+    }
+
+    .history-item:hover {
+      padding: 10px 10px;
+      border-radius: 6px;
+      transition: background 0.2s ease;
+      cursor: pointer;
+      background-color: #9ca3af;
+      text-decoration: line-through;
+    }
+
+    .history div:not(:last-child) {
+      margin-bottom: 6px;
+    }
+
+    /* ---------------- RESPONSIVE ---------------- */
+    @media (max-width: 400px) {
+      .calculator {
+        width: 95%;
+      }
+    }
