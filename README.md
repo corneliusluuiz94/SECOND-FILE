@@ -1,17 +1,15 @@
- System Architecture
+## System Architecture
 
-The calculator application follows a simple frontend
-architecture consisting of three main technologies:
+The calculator application follows a simple frontend architecture built with three core technologies:
 
-- HTML5: Provides the calculator structure and interface.
-- CSS3: Handles styling, layout and responsiveness.
-- JavaScript: Manages user interactions, calculations,
-  expression parsing and calculation history.
+- **HTML5:** Provides the calculator structure and user interface.
+- **CSS3:** Handles styling, layout, and responsiveness.
+- **JavaScript:** Manages user interactions, mathematical calculations, expression parsing, and calculation history.
 
-  Architecture Diagram
+### Architecture Diagram
 
-  ```mermaid
-  flowchart TB
+```mermaid
+flowchart TB
     A(["👤 USER"]) --> B["🌐 HTML5<br/>Calculator Interface"]
 
     B --> C["🎨 CSS3<br/>Presentation Layer"]
@@ -41,28 +39,20 @@ architecture consisting of three main technologies:
     class E parser
     class F history
     class G,H,I,J output
-    ```
+```
 
-Application Flow
+### Application Flow
 
-The user enters a mathematical expression through the calculator interface.
+1. The user enters a mathematical expression through the calculator interface.
+2. JavaScript captures and processes the input.
+3. The custom expression parser evaluates the mathematical expression.
+4. The result is displayed on the calculator screen.
+5. The history manager stores previous calculations and allows users to delete individual records or clear the entire history.
 
-JavaScript captures and processes the input.
+### Technologies Used
 
-The custom expression parser evaluates the mathematical expression.
-
-The result is displayed on the calculator screen.
-
-The history manager stores previous calculations and allows users to delete individual records or clear the entire history.
-
-Technologies Used
-
-HTML5
-
-CSS3
-
-Vanilla JavaScript
-
-Custom Mathematical Expression Parser
-
-Git and GitHub
+- HTML5
+- CSS3
+- Vanilla JavaScript
+- Custom Mathematical Expression Parser
+- Git and GitHub  
